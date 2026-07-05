@@ -71,6 +71,14 @@ The project uses four primary datasets:
 ![Input Schema](assets/input_schema.png)
  
 --- 
+
+## Example dbt Model
+ 
+The project uses modular dbt models with Jinja templating (`ref()`) to build reusable transformations and dimensional models.
+ 
+![Example dbt Model](assets/dim_listings_w_hosts.png)
+ 
+ ---
  
 ## Project Structure
  
@@ -165,7 +173,7 @@ The repository includes the source schema diagram used during development.
  
 GitHub Repository:
  
-https://github.com/AnanyaMadhu29/airbnb-analytics-engineering
+https://github.com/AnanyaMadhu29/airbnb-analytics-engineering-pipline
  
 ---
  
@@ -175,4 +183,4 @@ https://github.com/AnanyaMadhu29/airbnb-analytics-engineering
  
 Senior Software Engineer | Aspiring Data Engineer
  
-LinkedIn: *(Add your LinkedIn URL here)*
+LinkedIn: https://www.linkedin.com/in/ananya-madhu-626474231/
